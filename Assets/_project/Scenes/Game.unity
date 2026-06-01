@@ -3094,8 +3094,6 @@ MonoBehaviour:
   - {fileID: 1202518748}
   waveText: {fileID: 2134211744}
   enemyText: {fileID: 675651634}
-  numberOfWaves: 1
-  enemiesPerWave: 5
 --- !u!1001 &899655673
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5976,6 +5974,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 17831390}
     m_Modifications:
+    - target: {fileID: 227942246764607370, guid: 5aa094a931d6c024f96e32111dc290f8, type: 3}
+      propertyPath: bullet
+      value: 
+      objectReference: {fileID: 1916600279156190, guid: 1529e4fad27d3bd45881a748eda82dc1, type: 3}
     - target: {fileID: 227942246764607370, guid: 5aa094a931d6c024f96e32111dc290f8, type: 3}
       propertyPath: cinemachineCamera
       value: 

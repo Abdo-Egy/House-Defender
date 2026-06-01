@@ -14,8 +14,8 @@ public class WaveManager : MonoBehaviour
 
     List<GameObject> activeEnemies = new List<GameObject>();
 
-    [SerializeField] int numberOfWaves = 1;
-    [SerializeField] int enemiesPerWave = 5;
+    int numberOfWaves = 1;
+    int enemiesPerWave = 5;
 
     private void Awake()
     {

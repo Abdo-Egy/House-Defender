@@ -598,6 +598,37 @@ Transform:
   - {fileID: 7144274279765668595}
   m_Father: {fileID: 4282053859353385880}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3125624832281233612
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5634390672739294322}
+  m_Layer: 0
+  m_Name: ShootPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5634390672739294322
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3125624832281233612}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7276132, y: 0.00025620087, z: -0.0013377784, w: 0.68598634}
+  m_LocalPosition: {x: -0.00008326737, y: 0.019663017, z: -0.00032768757}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3216957510885819277}
+  m_LocalEulerAnglesHint: {x: -93.376, y: -2.2369995, z: 2.149002}
 --- !u!1 &3234608546770368708
 GameObject:
   m_ObjectHideFlags: 0
@@ -1414,7 +1445,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7046398485503838167}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1575,10 +1606,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2cde5bd862ab5046bc56381e89023c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerShoot
+  bullet: {fileID: 8852470645579897513, guid: 360bc429c4dd9394ea89459469d5d843, type: 3}
+  shootPoint: {fileID: 5634390672739294322}
   maxFOV: 60
   minFOV: 40
   fireRateInSecond: 10
-  rotationSpeed: 200
   cinemachineCamera: {fileID: 0}
 --- !u!1 &7406317916736594145
 GameObject:
@@ -1792,7 +1824,8 @@ Transform:
   m_LocalPosition: {x: 0.052, y: 0.216, z: 0.106}
   m_LocalScale: {x: 21.13837, y: 21.138367, z: 21.138369}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 5634390672739294322}
   m_Father: {fileID: 2470648674610632745}
   m_LocalEulerAnglesHint: {x: -3.839, y: 0.747, z: -7.536}
 --- !u!33 &7270430994285236902
